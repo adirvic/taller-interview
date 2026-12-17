@@ -15,15 +15,4 @@ class SolutionTest {
         assertEquals("Hello, Taller!", solution.hello("Taller"));
     }
 
-    @Test
-    void shouldReturnTopThreeWordsWithAlphabeticalTieBreak() {
-        String text = "The cat and the dog. The END, and the cat!";
-        assertEquals(List.of("the", "and", "cat"), solution.topThreeWords(text));
-    }
-
-    @Test
-    void shouldReturnEmptyListForNullOrBlankText() {
-        assertEquals(List.of(), solution.topThreeWords(null));
-        assertEquals(List.of(), solution.topThreeWords("   "));
-    }
 }

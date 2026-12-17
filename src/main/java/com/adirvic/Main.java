@@ -6,6 +6,5 @@ public class Main {
         Solution solution = new Solution();
         System.out.println(solution.hello("Taller"));
 
-        System.out.println(solution.topThreeWords("The cat and the dog. The END, and the cat!"));
     }
 }
